@@ -1,0 +1,18 @@
+# --- Backend (Maven/Java) ---
+backend/target/
+*.iml
+.idea/
+*.log
+
+# --- Frontend (Node/Vite) ---
+frontend/node_modules/
+frontend/dist/
+*.log
+
+# --- OS / Editor ---
+.DS_Store
+Thumbs.db
+.vscode/
+
+# --- Docker ---
+*.env
